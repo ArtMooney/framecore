@@ -35,7 +35,7 @@
         "@pinia/nuxt": "^1.0.3",
         "@tailwindcss/vite": "^4.3.5",
         "drizzle-orm": "^0.45.4",
-        "framecore-cms": "github:ArtMooney/framecore-cms#0.3.3",
+        "framecore-cms": "github:ArtMooney/framecore-cms#0.3.5",
         "nuxt": "^4.6.4",
         "pinia": "^4.1.0",
         "shaders": "4.0.7",
